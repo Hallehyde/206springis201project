@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Halle Hyde | Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #fff7ed, #fdf2f8, #eef2ff);
+      color: #2d2d2d;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 80px 10%;
+      text-align: center;
+    }
+
+    .hero {
+      max-width: 900px;
+      margin: auto;
+      background: rgba(255, 255, 255, 0.75);
+      padding: 55px 35px;
+      border-radius: 28px;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+    }
+
+    .tag {
+      display: inline-block;
+      background: #ffe4e6;
+      color: #9f1239;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 52px;
+      color: #312e81;
+      margin-bottom: 12px;
+    }
+
+    .subtitle {
+      font-size: 20px;
+      color: #555;
+      max-width: 720px;
+      margin: 0 auto 26px;
+    }
+
+    .contact {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 15px;
+    }
+
+    .contact span,
+    .contact a {
+      background: #ffffff;
+      color: #333;
+      text-decoration: none;
+      padding: 10px 14px;
+      border-radius: 999px;
+      border: 1px solid #eee;
+    }
+
+    main {
+      max-width: 1050px;
+      margin: auto;
+      padding: 0 10% 60px;
+    }
+
+    section {
+      margin-bottom: 55px;
+    }
+
+    h2 {
+      font-size: 28px;
+      color: #312e81;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.88);
+      padding: 26px;
+      border-radius: 22px;
+      margin-bottom: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      box-shadow: 0 8px 24px rgba(49, 46, 129, 0.07);
+    }
+
+    h3 {
+      font-size: 21px;
+      color: #be123c;
+      margin-bottom: 6px;
+    }
+
+    .muted {
+      color: #666;
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .highlight {
+      font-size: 21px;
+      background: #ffffff;
+      border-left: 6px solid #fb7185;
+      padding: 28px;
+      border-radius: 18px;
+      box-shadow: 0 8px 24px rgba(251, 113, 133, 0.13);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    .skill {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 18px;
+      text-align: center;
+      font-weight: 600;
+      color: #312e81;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+    }
+
+    .skill:nth-child(even) {
+      background: #ffe4e6;
+      color: #9f1239;
+    }
+
+    .skill:nth-child(3n) {
+      background: #e0f2fe;
+      color: #075985;
+    }
+
+    footer {
+      text-align: center;
+      padding: 35px 10%;
+      color: #555;
+      font-size: 14px;
+      background: rgba(255, 255, 255, 0.5);
+    }
+
+    @media (max-width: 700px) {
+      h1 {
+        font-size: 38px;
+      }
+
+      .hero {
+        padding: 40px 24px;
+      }
+
+      main {
+        padding: 0 7% 50px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="hero">
+      <p class="tag">BYU Business Management Student</p>
+      <h1>Halle Hyde</h1>
+      <p class="subtitle">
+        A driven, dependable, people-focused student with experience in leadership,
+        customer service, marketing, teaching, and team development.
+      </p>
+
+      <div class="contact">
+        <span>Provo, Utah</span>
+        <span>385-314-9457</span>
+        <a href="mailto:Hallejohyde@icloud.com">Hallejohyde@icloud.com</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>About Me</h2>
+      <div class="highlight">
+        I am a Brigham Young University student studying Business Management with a strong work ethic,
+        a lot of drive, and a genuine love for working with people. I care about showing up, learning quickly,
+        and doing work that I can be proud of.
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+
+      <div class="card">
+        <h3>Brigham Young University</h3>
+        <p class="muted">Bachelor in Business Management | Expected Graduation: May 2028</p>
+      </div>
+
+      <div class="card">
+        <h3>Utah State University</h3>
+        <p class="muted">Associate Degree</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+
+      <div class="card">
+        <h3>MTC Teacher</h3>
+        <p class="muted">Starting May 2026</p>
+        <ul>
+          <li>Teach, mentor, and support missionaries in a professional training environment.</li>
+          <li>Use communication, leadership, and teaching skills to help others grow with confidence.</li>
+          <li>Bring energy, preparation, and care into a role focused on personal development and service.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Marketing Support — DIY Company</h3>
+        <p class="muted">Marketing and business support</p>
+        <ul>
+          <li>Assist with marketing efforts for a DIY-focused company.</li>
+          <li>Support content, brand awareness, and customer-facing communication.</li>
+          <li>Apply creativity, organization, and business skills to help promote company growth.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Restaurant Manager / Waitress</h3>
+        <ul>
+          <li>Led team members and helped daily operations run smoothly.</li>
+          <li>Trained new employees, managed schedules, and supported team development.</li>
+          <li>Provided strong customer service in a fast-paced environment.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Receptionist</h3>
+        <ul>
+          <li>Managed front desk operations in a professional setting.</li>
+          <li>Answered phones, scheduled appointments, and maintained organized records.</li>
+          <li>Created a welcoming and professional first impression for clients.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Storage & Rental Associate</h3>
+        <ul>
+          <li>Assisted customers with storage rentals and U-Haul check-in/check-out.</li>
+          <li>Processed reservations, payments, and rental agreements accurately.</li>
+          <li>Maintained equipment, facility cleanliness, and customer readiness.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Caller</h3>
+        <ul>
+          <li>Communicated clearly and professionally with clients over the phone.</li>
+          <li>Maintained accurate records and followed communication protocols.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Nanny</h3>
+        <ul>
+          <li>Provided dependable childcare in a safe and structured environment.</li>
+          <li>Managed schedules, routines, and daily responsibilities.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Leadership & Service</h2>
+
+      <div class="card">
+        <h3>Full-Time Missionary — Chile Antofagasta Mission</h3>
+        <ul>
+          <li>Served in leadership roles focused on training, supporting, and motivating others.</li>
+          <li>Taught and communicated with people from diverse backgrounds.</li>
+          <li>Developed discipline, adaptability, teamwork, and Spanish communication skills.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Young Women’s President</h3>
+        <ul>
+          <li>Served two terms as president and additional time in the presidency.</li>
+          <li>Led meetings, activities, and service opportunities.</li>
+          <li>Mentored and supported youth through organization and leadership.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+
+      <div class="grid">
+        <div class="skill">Leadership</div>
+        <div class="skill">Customer Service</div>
+        <div class="skill">Marketing Support</div>
+        <div class="skill">Spanish</div>
+        <div class="skill">Communication</div>
+        <div class="skill">Problem Solving</div>
+        <div class="skill">Team Development</div>
+        <div class="skill">Strong Work Ethic</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Why Work With Me?</h2>
+      <div class="card">
+        <p>
+          I am someone who works hard, learns fast, and takes responsibility seriously.
+          I bring energy, consistency, and a positive attitude to the teams I am part of.
+          I care about people, I care about doing things well, and I am motivated to keep growing.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 Halle Hyde | Built with purpose, drive, and a lot of hard work
+  </footer>
+
+</body>
+</html>
